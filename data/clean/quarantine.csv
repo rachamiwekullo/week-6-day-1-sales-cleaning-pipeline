@@ -1,0 +1,19 @@
+date,county,customer,amount,amount_kes,reason
+2026-09-21,Nakuru,Mutua,,,missing or unparseable amount
+2026-10-07,Kiambu,Baraka,,,missing or unparseable amount
+2026-10-11,Nairobi,Chebet,,,missing or unparseable amount
+2026-10-24,Mombasa,Njoroge,,,missing or unparseable amount
+2026-09-30,Kiambu,Kiptoo,,,missing or unparseable amount
+2026-09-19,Nairobi,Kiptoo,,,missing or unparseable amount
+2026-10-17,Kisumu,Wanjiku,,,missing or unparseable amount
+2026-09-06,Kiambu,Njoroge,KES 0,0.0,non-positive amount
+2026-09-22,Mombasa,Baraka,0,0.0,non-positive amount
+2026-10-02,Nakuru,Baraka,0,0.0,non-positive amount
+2026-10-01,Nairobi,Achieng,"KES 48,500/=",48500.0,exact duplicate
+2026-09-23,Nairobi,Njoroge,"Ksh 6,000",6000.0,exact duplicate
+2026-10-02,Kiambu,Wanjiku,"KES 18,000/=",18000.0,exact duplicate
+2026-09-29,Kisumu,Otieno,1000,1000.0,exact duplicate
+2026-09-26,Nakuru,Wanjiku,"KES 102,000/=",102000.0,exact duplicate
+2026-09-13,Kiambu,Kiptoo,"96,500",96500.0,exact duplicate
+2026-09-22,Kisumu,Hassan,96500,96500.0,exact duplicate
+2026-10-16,Nakuru,Achieng,"Ksh 14,000",14000.0,exact duplicate
